@@ -1,4 +1,4 @@
-import random
+import secrets
 import string
 
 def generate_password(panjang, pakai_huruf_besar, pakai_angka, pakai_simbol):
@@ -15,7 +15,7 @@ def generate_password(panjang, pakai_huruf_besar, pakai_angka, pakai_simbol):
     if not karakter:
         return None
 
-    password = ''.join(random.choice(karakter) for _ in range(panjang))
+    password = ''.join(secrets.choice(karakter) for _ in range(panjang))
     return password
 
 
